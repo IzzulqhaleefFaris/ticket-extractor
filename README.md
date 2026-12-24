@@ -17,6 +17,7 @@ data/gold_labels.jsonl + src/eval.py -> data/eval_report.json
 ```
 
 ## Project Structure
+```text
 ticket-extractor/
 ├── data/
 │   ├── sample_tickets.jsonl
@@ -28,12 +29,15 @@ ticket-extractor/
 │   └── eval.py
 ├── .gitignore
 └── README.md
+```
 
 ## Setup
+```text
 python3 -m venv .venv
 source .venv/bin/activate
 pip install ollama pydantic
 ollama pull <your-model>
+```
 
 ## Usage
 ```text
