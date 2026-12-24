@@ -36,7 +36,7 @@ ticket-extractor/
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-ollama pull <your-model>
+ollama pull <your-model> -> Access to https://ollama.com/library
 ```
 
 ## Usage
