@@ -1,0 +1,15 @@
+{"ticket_id": "T-001", "category": "billing", "severity": "high"}
+{"ticket_id": "T-002", "category": "bug", "severity": "medium"}
+{"ticket_id": "T-003", "category": "access", "severity": "high"}
+{"ticket_id": "T-004", "category": "feature_request", "severity": "low"}
+{"ticket_id": "T-005", "category": "access", "severity": "critical"}
+{"ticket_id": "T-006", "category": "billing", "severity": "low"}
+{"ticket_id": "T-007", "category": "billing", "severity": "high"}
+{"ticket_id": "T-008", "category": "other", "severity": "low"}
+{"ticket_id": "T-009", "category": "billing", "severity": "low"}
+{"ticket_id": "T-010", "category": "bug", "severity": "high"}
+{"ticket_id": "T-011", "category": "other", "severity": "low"}
+{"ticket_id": "T-012", "category": "bug", "severity": "high"}
+{"ticket_id": "T-013", "category": "feature_request", "severity": "low"}
+{"ticket_id": "T-014", "category": "billing", "severity": "medium"}
+{"ticket_id": "T-015", "category": "bug", "severity": "medium"}
