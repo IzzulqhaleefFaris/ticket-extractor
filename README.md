@@ -50,5 +50,6 @@ python src/eval.py
 
 ## Evaluation Results (115 tickets)
 | Model | Schema Pass % | Retry % | Category Acc % | Severity Acc % | Avg Latency (ms) | p95 Latency (ms) |
+| :--- | :---: | :---: | :---: | :---: | ---: | ---: |
 | qwen2.5:7b | 100.0 | 1.7 | 66.7 | 73.3 | 1131.5 | 1347.4 |
 | llama3.2:latest | 100.0 | 2.6 | 60.0 | 46.7 | 624.7 | 685.0 |
