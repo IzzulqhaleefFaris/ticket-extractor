@@ -35,7 +35,7 @@ ticket-extractor/
 ```text
 python3 -m venv .venv
 source .venv/bin/activate
-pip install ollama pydantic
+pip install -r requirements.txt
 ollama pull <your-model>
 ```
 
