@@ -14,6 +14,7 @@ data/sample_tickets.jsonl
        └── Fail (after retries) -> Dead-letter queue (data/failed_tickets.jsonl)
 
 data/gold_labels.jsonl + src/eval.py -> data/eval_report.json
+```
 
 ## Project Structure
 ticket-extractor/
