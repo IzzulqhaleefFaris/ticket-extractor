@@ -36,11 +36,13 @@ pip install ollama pydantic
 ollama pull <your-model>
 
 ## Usage
+```text
 # Run batch extraction and upsert valid records into SQLite
 python src/extractor.py
 
 # Benchmark against hand-labeled gold tickets
 python src/eval.py
+```
 
 ## Evaluation Results (115 tickets)
 | Model | Schema Pass % | Retry % | Category Acc % | Severity Acc % | Avg Latency (ms) | p95 Latency (ms) |
